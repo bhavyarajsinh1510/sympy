@@ -487,7 +487,7 @@ def ordinal(num: SupportsIndex) -> str:
     # modified from https://codereview.stackexchange.com/questions/41298/producing-ordinal-numbers
     n = as_int(num)
     k = abs(n) % 100
-    if 11 <= k <= 12:
+    if 11 <= k <= 13:
         suffix = 'th'
     elif k % 10 == 1:
         suffix = 'st'
